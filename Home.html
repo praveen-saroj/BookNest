@@ -18,15 +18,18 @@
     
 </head>
 <body>
-
+<script src="script.js"></script>
     <header>
         <nav>
             <img src="images/logo1.png" alt="BookNest_logo">
-            <ul>
+            <button class="menu-btn" onclick="toggle_Menu()">
+                <i id="menu_icon" class="fa-solid fa-bars"></i>
+            </button>
+            <ul id="nav_menu">
                 <li><a href="Home.html">Home</a></li>
                 <li><a href="Books.html">Books</a></li>
                 <li><a href="Categories.html">Categories</a></li>
-                <li><a href="Cart.html"><i class="fa-solid fa-cart-shopping"></i>Cart</a></li>
+                <li><a href="Cart.html"><i class="fa-solid fa-cart-shopping"></i></a></li>
                 <li><a href="Login.html"><i class="fa-solid fa-arrow-right-to-bracket"></i>Login</a></li>
             </ul>
         </nav>
@@ -47,6 +50,7 @@
             <p>
                 Watch this short video to explore our cozy colletion , vintage aisles, and digital library features!
             </p>
+
         </div>
         <div class="video-box">
             <video  autoplay muted loop>
@@ -56,13 +60,62 @@
        
     </section>
 
-    <section class="about-section">
+    <!-- <section class="about-section">
     <div class="about-container">
         <h2>About BookNest</h2>
         <p>BookNest is a premium online bookstore dedicated to passionate readers. We curate a diverse collection of fiction, non-fiction, academic resources,
-            and cozy literature. Our mission is to deliver knowledge and inspiration right to your doorstep at the best possible value.</p>
+        and cozy literature. Our mission is to deliver knowledge and inspiration right to your doorstep at the best possible value.</p>
     </div>
-</section>
+</section> -->
+
+<footer>
+    <div class="footer-container">
+        <div class="footer-box">
+            <div class="footer-icons">
+            <i class="fa-solid fa-shield-halved"></i>
+            </div>
+           <div>
+             <h3>Secure Payment</h3>
+            <p>100% secure and trusted</p>
+           </div>
+        </div>
+
+        <div class="footer-box">
+            <div class="footer-icons">
+            <i class="fa-solid fa-truck-fast"></i>
+            </div>
+            <div>
+                <h3>Fast Delivery</h3>
+            <p>Quick delivery at your door</p>
+            </div>
+        </div>
+
+        <div class="footer-box">
+            <div class="footer-icons">
+                <i class="fa-solid fa-arrow-rotate-left"></i>
+            </div>
+            <div>
+                <h3>Easy Returns</h3>
+                <p>Hassle-free returns</p>
+            </div>
+        </div>
+
+         <div class="footer-box">
+            <div class="footer-icons">
+                <i class="fa-solid fa-headset"></i>
+            </div>
+            <div>
+                <h3>24/7 Support</h3>
+            <p>We are here to help</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="book-footer footer-border">
+         <p>Thank you for visiting BookNest!</p>
+        <p> &copy; 2026 BookNest. All Rights Reserved.</p>
+    </div>
+</footer>
 
 </body>
 </html>

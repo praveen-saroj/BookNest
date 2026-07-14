@@ -3,9 +3,162 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Document</title> <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" 
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" 
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link href="https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Inter:ital,
+    opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Playfair:ital,opsz,wght@0,5..1200,
+    300..900;1,5..1200,300..900&family=Pliant:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <link rel="icon" href="images/favicon_io/favicon.ico" type="images/favicon.ico">
+
+    <link rel="stylesheet" href="style.css">
+
 </head>
 <body>
-    This is mt cart section
+   <script src="script.js"></script>
+    <header>
+        <nav>
+            <img src="images/logo1.png" alt="BookNest_logo">
+            <button class="menu-btn" onclick="toggle_Menu()">
+                <i id="menu_icon" class="fa-solid fa-bars"></i>
+            </button>
+            <ul id="nav_menu">
+                <li><a href="Home.html">Home</a></li>
+                <li><a href="Books.html">Books</a></li>
+                <li><a href="Categories.html">Categories</a></li>
+                <li><a href="Cart.html"><i class="fa-solid fa-cart-shopping"></i></a></li>
+                <li><a href="Login.html"><i class="fa-solid fa-arrow-right-to-bracket"></i>Login</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <!-- main conatiner  box -->
+    <div class="cart-section">
+    <h1>Your Shopping Cart</h1>
+    <!--divide two part-->
+    <div class="cart-container">
+       <!-- <h2>hi</h2> -->
+        <!-- "Left side cart item "-->
+         <div class="cart-items">
+            <div class="cart-item">
+                <div class="book-info">
+                    <img src="images/wings-of-fire-book-cover-im-author-apj-abdul-kalam.png" alt="book cover" class="book-cover">
+                    <div class="book-details">
+                        <h3>Wings of fire</h3>
+                        <p><b>Author:</b> APJ Abdul Kalam</p>
+                        <p><b>Format:</b> Paperback</p>
+                    </div>
+                </div>
+                <!--Quantity controls-->
+                <div class="quantity-controls">
+                    <button><i class="fa-solid fa-minus"></i></button>
+                    <span>1</span>
+                    <button><i class="fa-solid fa-plus"></i></button>
+                </div>
+                <!--Price and delete btn-->
+                <div class="price-tag">₹499</div>
+                <button class="remove-btn"><i class="fa-regular fa-trash-can"></i></button>
+            </div>
+
+             <div class="cart-item">
+                <div class="book-info">
+                    <img src="images/clean-code-book-cover.png" alt="book cover" class="book-cover">
+                    <div class="book-details">
+                        <h3>Clean Code</h3>
+                        <p><b>Author:</b> Robert C. Martin</p>
+                        <p><b>Format:</b> Hardcover</p>
+                    </div>
+                </div>
+                <!--Quantity controls-->
+                 <div class="quantity-controls">
+                    <button><i class="fa-solid fa-minus"></i></button>
+                    <span>1</span>
+                    <button><i class="fa-solid fa-plus"></i></button>
+                </div>
+                <!--Price and delete btn-->
+                <div class="price-tag">₹399</div>
+                <button class="remove-btn"><i class="fa-regular fa-trash-can"></i></button>
+            </div>
+         </div>
+
+         <!--Right side cart item-->
+
+         <div class="order-summary">
+            <h2>Order Summary</h2>
+
+            <div class="summary-row">
+                <span>Subtotal</span>
+                <span>₹898</span>
+            </div>
+
+            <div class="summary-row">
+                <span>Shipping Charges</span>
+                <span id="green">Free</span>
+            </div>
+
+            <div class="summary-row">
+                <span>Estimated Taxes</span>
+                <span>₹0</span>
+            </div>
+
+            <!--Final total-->
+
+            <div class="summary-row tatal" >
+                <span>Grand Total</span>
+                <span style=" color: #43b381;">₹899</span>
+            </div>
+
+            <button class="checkout-btn">Proceed to checkout</button>
+            <a href="Books.html" class="continue-link">Continue Shopping</a>
+
+         </div>
+    </div>
+</div>
+
+<footer>
+    <div class="footer-container">
+        <div class="footer-box">
+            <div class="footer-icons">
+            <i class="fa-solid fa-shield-halved"></i>
+            </div>
+           <div>
+             <h3>Secure Payment</h3>
+            <p>100% secure and trusted</p>
+           </div>
+        </div>
+
+        <div class="footer-box">
+            <div class="footer-icons">
+            <i class="fa-solid fa-truck-fast"></i>
+            </div>
+            <div>
+                <h3>Fast Delivery</h3>
+            <p>Quick delivery at your door</p>
+            </div>
+        </div>
+
+        <div class="footer-box">
+            <div class="footer-icons">
+                <i class="fa-solid fa-arrow-rotate-left"></i>
+            </div>
+            <div>
+                <h3>Easy Returns</h3>
+            <p>Hassle-free returns</p>
+            </div>
+        </div>
+
+         <div class="footer-box">
+            <div class="footer-icons">
+                <i class="fa-solid fa-headset"></i>
+            </div>
+            <div>
+                <h3>24/7 Support</h3>
+            <p>We are here to help</p>
+            </div>
+        </div>
+    </div>
+</footer>
 </body>
 </html>

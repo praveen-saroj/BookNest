@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" 
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" 
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link href="https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Inter:ital,
+    opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Playfair:ital,opsz,wght@0,5..1200,
+    300..900;1,5..1200,300..900&family=Pliant:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <link rel="icon" href="images/favicon_io/favicon.ico" type="images/favicon.ico">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+     <header>
+        <nav>
+            <img src="images/logo1.png" alt="BookNest_logo">
+            <ul>
+                <!-- <li><a href="Home.html">Home</a></li>
+                <li><a href="Books.html">Books</a></li>
+                <li><a href="Categories.html">Categories</a></li>
+                <li><a href="Cart.html"><i class="fa-solid fa-cart-shopping"></i></a></li> -->
+                <li><a href="Login.html"><i class="fa-solid fa-arrow-right-to-bracket"></i>Login</a></li>
+            </ul>
+        </nav>
+    </header>
+   <div class="container">
+    <div class="left">
+
+        <div class="logo">
+            <img src="images/logo1.png">
+            <div>
+                <h2>BookNest</h2>
+                <p>Read More, Learn More</p>
+            </div>
+        </div>
+
+        <div class="welcome">
+            <h1>Welcome Back!</h1>
+            <p>Sign in to explore your favorite books.</p>
+        </div>
+
+        <div class="bottom-image">
+            <img src="media/cup.png">
+        </div>
+     </div>
+    
+     <div class="right" id="form-container">
+
+        <div class="form-box">
+            <h1>Register</h1>
+            <p>Please fill the form to create account</p>
+            
+            <form>
+                <label>Full Name</label>
+                <div class="input-box">
+                    <i class="fa-regular fa-user"></i>
+                    <input type="email" placeholder="Enter your full name" required>
+                </div>
+
+                <label>Email Address</label>
+                <div class="input-box">
+                    <i class="fa-regular fa-envelope"></i>
+                    <input type="email" placeholder="Enter your email" id="email" required>
+                </div>
+
+                <label>Password</label>
+                <div class="input-box">
+                    <i class="fa-solid fa-lock"></i>
+                    <input type="password" placeholder="Create a password " id="password" required >
+                    <i class="fa-regular fa-eye eye" onclick="toggle_password()"></i>
+                </div>
+
+                 <label>Confirm Password</label>
+                <div class="input-box">
+                    <i class="fa-solid fa-lock"></i>
+                    <input type="password" placeholder="Confirm your password" id="con_password" required >
+                    <i class="fa-regular fa-eye eye" onclick="confirm_password()"></i>
+                </div>
+
+                <!-- <div class="options">
+                    <input type="checkbox" name="c1"> Remember me
+                    <a href="">Forgot Password?</a>
+                </div> -->
+              <button type="button" >Register</button>
+            </form>
+            
+            <div class="divider">
+                <span>-------------- or continue with -------------</span>
+            </div>
+
+            <div class="social">
+                <button><i class="fa-brands fa-google"></i>Google</button>
+                <button><i class="fa-brands fa-facebook"></i>Facebook</button>
+             </div>
+             
+            <p class="register"> Already have an account? <a href="Login.html">login here</a></p>
+        </div>
+    </div>
+</div>
+</body>
+</html>
